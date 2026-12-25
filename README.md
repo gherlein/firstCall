@@ -38,3 +38,8 @@ This is really just a learning hack I did to kick the tires.  It does not do any
 
 More to come!
 
+## Write-ups
+
+I wrote about this on my blog:
+
+- [Back to the (Phone) Future!  Changing roles!](https://blog.herlein.com/post/webrtc-phone/)
